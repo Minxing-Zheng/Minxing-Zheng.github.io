@@ -1,5 +1,7 @@
 # Homepage news, newest first. `text` accepts Markdown.
 - date: Dec 2026
+  text: "[RADAR](/publication/deciding-when-to-decide) accepted to **AAAI 2027**."
+- date: Dec 2026
   upcoming: true
   text: "I’ll be presenting [ORCA](/publication/generative-conformal-prediction) at NeurIPS 2026 and [LatentCP](/publication/latent-conformal-inference) at the ML×OR Workshop in Atlanta. Please [reach out](mailto:minxingz@andrew.cmu.edu) if you’ll be there!"
 - date: Nov 2026
