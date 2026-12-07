@@ -27,7 +27,7 @@ Before joining Carnegie Mellon, I received an {{ usc.degree }} in {{ usc.field }
 
 ## News
 
-{% assign news_shown = 8 %}
+{% assign news_shown = 7 %}
 <ul class="news-list">
 {% for item in site.data.news limit: news_shown %}
   {% include news-item.html item=item %}
