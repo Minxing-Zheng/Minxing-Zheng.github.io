@@ -1,5 +1,8 @@
 ---
 title: "Beyond Prediction: Conformal Inference for Latent Distributional Parameters"
+short: "LatentCP"
+plain: "Some quantities can’t be measured directly, like the age of an ancient bone or wildfire risk. *LatentCP* still gives them valid uncertainty quantification, without a prior or estimating the latent parameters."
+page_figure: false   # the thumbnail is the full poster, unreadable at page width
 collection: publications
 category: workshops
 cv_order: 1

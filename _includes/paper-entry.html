@@ -10,6 +10,7 @@
       {% else %}
         <span class="paper__badge paper__badge--preprint">Preprint</span>
       {% endif %}
+      {% if p.short %}<span class="paper__short">{{ p.short }}</span>{% endif %}
       <span class="paper__date">{{ p.date | date: "%b %Y" }}</span>
     </div>
     <a class="paper__title" href="{{ base_path }}{{ p.url }}">{{ p.title }}</a>

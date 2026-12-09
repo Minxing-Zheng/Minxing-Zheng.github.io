@@ -45,6 +45,10 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% if page.collection == 'publications' %}
+          {% if page.plain %}<p class="paper-page__lead">{{ page.plain | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+          {% if page.thumb %}{% unless page.page_figure == false %}<figure class="paper-page__figure"><img src="{{ base_path }}{{ page.figure | default: page.thumb }}" alt="{{ page.thumb_alt | default: page.title }}">{% if page.thumb_alt %}<figcaption>{{ page.thumb_alt }}</figcaption>{% endif %}</figure>{% endunless %}{% endif %}
+        {% endif %}
         {{ content }}
 
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}

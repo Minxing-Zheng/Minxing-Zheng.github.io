@@ -1,5 +1,6 @@
 ---
 title: "Decision-Focused Calibration with Adaptive Conformal Predictive Distributions"
+short: "AdaCF"
 collection: publications
 category: preprints
 cv_order: 3

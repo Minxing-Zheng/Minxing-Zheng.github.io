@@ -1,5 +1,7 @@
 ---
 title: "Deciding When to Decide: Testing Operational Suboptimality Under Distributional Shift"
+short: "RADAR"
+plain: "Data always drifts, but not every shift matters. *RADAR* tells you when a shift actually degrades your current decision and warrants a change."
 collection: publications
 category: conferences
 cv_order: 4
@@ -20,6 +22,7 @@ featured_order: 4
 feature_summary: "RADAR tests whether a deployed decision remains operationally adequate as the data distribution shifts."
 citation: 'Minxing Zheng, Holly Wiberg, and Shixiang Zhu. (2027). &quot;Deciding When to Decide: Testing Operational Suboptimality Under Distributional Shift.&quot; In <i>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)</i>.'
 thumb: "/images/papers/radar.jpg"
+figure: "/images/papers/radar-wide.jpg"   # same figure without the card padding, for the paper page
 thumb_fit: contain
 thumb_alt: "Two-zone redistricting under a decision-irrelevant and a decision-relevant shift"
 ---

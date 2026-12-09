@@ -1,5 +1,7 @@
 ---
 title: "Generative Conformal Prediction with Optimized Coverage Allocation"
+short: "ORCA"
+plain: "How much should you trust a generative model’s answer? *ORCA* provides uncertainty sets around its generated samples that contain the true answer with high probability."
 collection: publications
 category: conferences
 cv_order: 1

@@ -1,6 +1,8 @@
 # Homepage news, newest first. Milestones only; talks and posters are listed under each paper (talks.yml).
 - date: Dec 2026
-  text: "[RADAR](/publication/deciding-when-to-decide) accepted to **AAAI 2027**."
+  accepted: true
+  text: "🎉 [RADAR](/publication/deciding-when-to-decide) accepted to **AAAI 2027**, with Holly Wiberg and Shixiang Zhu."
+  note: "Data always drifts, but not every shift matters. *RADAR* tells you when a shift actually degrades your current decision and warrants a change."
 - date: Dec 2026
   upcoming: true
   text: "Presenting [ORCA](/publication/generative-conformal-prediction) and [LatentCP](/publication/latent-conformal-inference) at **NeurIPS 2026** in Atlanta. Please [reach out](mailto:minxingz@andrew.cmu.edu) if you’ll be there!"
@@ -9,11 +11,15 @@
 - date: Oct 2026
   text: "Presented power-system resilience work with [Duquesne Light](https://www.duquesnelight.com) at the **[2026 CEIC Advisory Committee Meeting](https://www.cmu.edu/ceic/events-seminars/index.html)**."
 - date: Oct 2026
-  text: "Short version of [LatentCP](/publication/latent-conformal-inference) accepted to the **NeurIPS 2026 Workshop on ML×OR**."
+  accepted: true
+  text: "[LatentCP](/publication/latent-conformal-inference) accepted to the **NeurIPS 2026 Workshop on ML×OR**, with Wenbin Zhou and Shixiang Zhu."
+  note: "Some quantities can’t be measured directly, like the age of an ancient bone or wildfire risk. *LatentCP* still gives them valid uncertainty quantification, without a prior or estimating the latent parameters."
 - date: Oct 2026
   text: "New preprints: [CASA](/publication/sample-efficient-generative-conformal-prediction) and [AdaCF](/publication/decision-focused-calibration)."
 - date: Sep 2026
-  text: "[ORCA](/publication/generative-conformal-prediction) accepted to **NeurIPS 2026**. Try the [interactive demo](/orca/)."
+  accepted: true
+  text: "🎉 [ORCA](/publication/generative-conformal-prediction) accepted to **NeurIPS 2026**, with Shixiang Zhu."
+  note: "How much should you trust a generative model’s answer? *ORCA* provides uncertainty sets around its generated samples that contain the true answer with high probability. [Try the demo](/orca/)."
 - date: Aug 2026
   text: "New preprints: [RADAR](/publication/deciding-when-to-decide) and [LatentCP](/publication/latent-conformal-inference)."
 - date: May 2026

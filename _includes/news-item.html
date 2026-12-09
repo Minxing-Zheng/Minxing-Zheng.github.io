@@ -2,7 +2,8 @@
 <li>
   <span class="news-list__date">{{ item.date }}</span>
   <div class="news-list__text">
-    {% if item.upcoming %}<span class="news-list__tag">Upcoming</span> {% endif %}{% capture news_html %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}{% endcapture %}{% include nowidow.html html=news_html %}
+    {% if item.accepted %}<span class="news-list__tag news-list__tag--accepted">Paper</span> {% endif %}{% if item.upcoming %}<span class="news-list__tag">Upcoming</span> {% endif %}{% capture news_html %}{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}{% endcapture %}{% include nowidow.html html=news_html %}
+    {% if item.note %}{% capture note_html %}{{ item.note | markdownify | remove: "<p>" | remove: "</p>" }}{% endcapture %}<span class="news-list__note">{% include nowidow.html html=note_html %}</span>{% endif %}
     {% if item.bullets %}
     <ul class="news-list__bullets">
       {% for bullet in item.bullets %}{% capture bullet_html %}{{ bullet | markdownify | remove: "<p>" | remove: "</p>" }}{% endcapture %}<li>{% include nowidow.html html=bullet_html %}</li>{% endfor %}

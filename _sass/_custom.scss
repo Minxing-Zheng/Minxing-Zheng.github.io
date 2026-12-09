@@ -225,6 +225,34 @@ html[data-theme="dark"] {
   vertical-align: 0.08em;
 }
 
+/* Paper acceptances: a soft red chip, quieter than a solid one but distinct from the outlined Upcoming tag. */
+.news-list__tag--accepted {
+  background: #fbeaea;
+  box-shadow: none;
+  color: #a3262c;
+}
+
+html[data-theme="dark"] .news-list__tag--accepted {
+  background: rgba(214, 69, 75, 0.18);
+  color: #f19a9d;
+}
+
+/* A short plain-language note under a news item: its own line, smaller and grey, with a thin rule. */
+.news-list__note {
+  display: block;
+  margin-top: 0.2rem;
+  padding-left: 0.6rem;
+  border-left: 2px solid var(--site-line);
+  color: var(--site-muted);
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+/* Method names inside a note: italic and a shade darker than the note text. */
+.news-list__note em {
+  color: var(--site-text);
+}
+
 .news-more {
   margin-top: 0.3rem;
 }
@@ -355,6 +383,14 @@ html[data-theme="dark"] {
   color: var(--site-muted);
   font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
+}
+
+/* Short method name (RADAR, ORCA, ...) next to the venue badge, matching the names used in News. */
+.paper__short {
+  color: var(--site-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .paper__body {
@@ -536,4 +572,38 @@ html[data-theme="dark"] {
   margin-bottom: 0 !important;
   font-size: 0.84rem !important;
   font-weight: 600;
+}
+
+/* Paper pages: a plain-language lead and the paper's figure before the details. */
+.paper-page__lead {
+  color: var(--site-text);
+  font-size: 1.05em;
+  line-height: 1.55;
+}
+
+.paper-page__figure {
+  margin: 0 0 1.2em;
+}
+
+.paper-page__figure img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.paper-page__figure figcaption {
+  margin-top: 0.4em;
+  font-family: inherit;
+  color: var(--site-muted);
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+
+/* Dark mode: the GitHub mark is near-black and LinkedIn's blue is too dark on the dark background. */
+html[data-theme="dark"] .fa-github {
+  color: var(--site-text);
+}
+
+html[data-theme="dark"] .fa-linkedin {
+  color: #4f9fd6;
 }

@@ -1,5 +1,7 @@
 ---
 title: "Sample-Efficient Generative Conformal Prediction"
+short: "CASA"
+plain: "How many times should you sample an AI’s answer to judge its uncertainty? Easy questions need few samples and hard ones need more. *CASA* picks the number for each question, giving smaller uncertainty sets at the same budget."
 collection: publications
 category: preprints
 cv_order: 2
