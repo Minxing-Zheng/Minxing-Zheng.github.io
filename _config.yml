@@ -50,7 +50,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : # "bsky.app" # Replace this with you Bluesky username
+  bluesky          : "did:plc:s365dyzwwqzt3svy3qlko54w"   # Bluesky account ID, so the link survives handle changes
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -159,6 +159,7 @@ analytics:
 # Reading Files
 include:
   - .htaccess
+  - .well-known
   - _pages
   - files
 exclude:

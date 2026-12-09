@@ -10,6 +10,7 @@
   upcoming: true
   url: /publication/latent-conformal-inference
   event: NeurIPS 2026 Workshop on ML×OR, Atlanta
+  poster: /files/posters/latentcp_mlxor2026_poster.pdf
 - date: Nov 2026
   type: Talk
   url: /publication/learning-to-test
