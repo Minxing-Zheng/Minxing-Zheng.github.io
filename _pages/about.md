@@ -48,6 +48,10 @@ Before joining Carnegie Mellon, I received an {{ usc.degree }} in {{ usc.field }
 
 {% include paper-list.html %}
 
+## Talks and Presentations
+
+{% include talk-list.html %}
+
 ## Service
 
 **Reviewer:** NeurIPS, ICLR, ICML (Silver Reviewer, 2026), AISTATS, AAAI

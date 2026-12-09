@@ -9,8 +9,6 @@
 - date: Oct 2026
   text: "Grateful to receive **NeurIPS 2026 financial assistance**. Thank you, NeurIPS!"
 - date: Oct 2026
-  text: "Presented power-system resilience work with [Duquesne Light](https://www.duquesnelight.com) at the **[2026 CEIC Advisory Committee Meeting](https://www.cmu.edu/ceic/events-seminars/index.html)**."
-- date: Oct 2026
   accepted: true
   text: "[LatentCP](/publication/latent-conformal-inference) accepted to the **NeurIPS 2026 Workshop on ML×OR**, with Wenbin Zhou and Shixiang Zhu."
   note: "Some quantities can’t be measured directly, like the age of an ancient bone or wildfire risk. *LatentCP* still gives them valid uncertainty quantification, without a prior or estimating the latent parameters."

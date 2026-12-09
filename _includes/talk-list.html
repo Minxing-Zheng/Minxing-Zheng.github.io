@@ -1,0 +1,15 @@
+{% include base_path %}
+<ul class="news-list talk-list">
+{% for t in site.data.talks %}
+  {% assign pub = nil %}{% if t.url %}{% assign pub = site.publications | where: "url", t.url | first %}{% endif %}
+  <li>
+    <span class="news-list__date">{{ t.date }}</span>
+    <div class="news-list__text">
+      <span class="paper__talk-type{% if t.type contains 'Talk' %} paper__talk-type--talk{% endif %}">{{ t.type }}</span>
+      {% if t.upcoming %}<span class="news-list__tag">Upcoming</span> {% endif %}{{ t.event }}
+      <span class="talk-list__what">&middot; {% if pub %}{% assign label = pub.short | default: pub.title | split: ":" | first %}<a href="{{ base_path }}{{ pub.url }}">{{ label }}</a>{% else %}<em>{{ t.title }}</em>{% if t.note %}, {{ t.note | replace: "With ", "with " }}{% endif %}{% endif %}</span>
+      {% if t.slides %}<a class="talk-list__link" href="{{ base_path }}{{ t.slides }}">Slides</a>{% endif %}{% if t.poster %}<a class="talk-list__link" href="{{ base_path }}{{ t.poster }}">Poster</a>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ul>

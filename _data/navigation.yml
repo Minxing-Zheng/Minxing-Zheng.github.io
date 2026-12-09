@@ -9,7 +9,10 @@
 
 main:
   - title: "Publications"
-    url: /publications/
+    url: /#publications
+
+  - title: "Talks"
+    url: /#talks-and-presentations
 
   - title: "CV"
     url: /cv/

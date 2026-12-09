@@ -31,6 +31,11 @@ html[data-theme="dark"] {
 
 /* ---------- Masthead & headings ---------- */
 
+/* Menu links jump to homepage sections; leave room for the sticky menu bar. */
+html {
+  scroll-padding-top: 4.5rem;
+}
+
 .masthead {
   box-shadow: none;
   border-bottom: 1px solid var(--site-line);
@@ -492,6 +497,22 @@ html[data-theme="dark"] .news-list__tag--accepted {
 .archive .paper__talks a {
   margin-left: 0.3rem;
   font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Talks and Presentations list on the homepage: same date column as News, a little smaller. */
+.talk-list > li {
+  font-size: 0.95rem;
+}
+
+.talk-list__what {
+  color: var(--site-muted);
+}
+
+.page__content .talk-list__link {
+  margin-left: 0.4rem;
+  font-size: 0.82em;
   font-weight: 600;
   white-space: nowrap;
 }
