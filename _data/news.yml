@@ -4,8 +4,7 @@
   text: "🎉 [RADAR](/publication/deciding-when-to-decide) accepted to **AAAI 2027**, with Holly Wiberg and Shixiang Zhu."
   note: "Data always drifts, but not every shift matters. *RADAR* tells you when a shift actually degrades your current decision and warrants a change."
 - date: Dec 2026
-  upcoming: true
-  text: "Presenting [ORCA](/publication/generative-conformal-prediction) and [LatentCP](/publication/latent-conformal-inference) at **NeurIPS 2026** in Atlanta. Please [reach out](mailto:minxingz@andrew.cmu.edu) if you’ll be there!"
+  text: "Presented [ORCA](/publication/generative-conformal-prediction) and [LatentCP](/publication/latent-conformal-inference) at **NeurIPS 2026** in Atlanta."
 - date: Oct 2026
   text: "Grateful to receive **NeurIPS 2026 financial assistance**. Thank you, NeurIPS!"
 - date: Oct 2026

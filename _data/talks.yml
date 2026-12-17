@@ -1,13 +1,11 @@
 # Talks and posters, newest first. Entries with a paper `url` are listed under that paper in the publication list.
 - date: Dec 2026
   type: Poster
-  upcoming: true
   url: /publication/generative-conformal-prediction
   event: NeurIPS 2026, Atlanta
   poster: /files/posters/orca_poster.pdf
 - date: Dec 2026
   type: Poster
-  upcoming: true
   url: /publication/latent-conformal-inference
   event: NeurIPS 2026 Workshop on ML×OR, Atlanta
   poster: /files/posters/latentcp_mlxor2026_poster.pdf
