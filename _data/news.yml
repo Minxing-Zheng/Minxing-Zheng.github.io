@@ -1,6 +1,10 @@
 # Homepage news, newest first. Milestones only; talks and posters are listed under each paper (talks.yml).
 - date: Dec 2026
   accepted: true
+  text: "🎉 [Learning to Test](/publication/learning-to-test) accepted to **ICLR 2027**, with Zewei Deng, Liyan Xie, and Shixiang Zhu."
+  note: "Can we detect when a power grid becomes unstable under new operating conditions? *Learning to Test* learns a representation of stable runs and uses it to test new runs for instability."
+- date: Dec 2026
+  accepted: true
   text: "🎉 [RADAR](/publication/deciding-when-to-decide) accepted to **AAAI 2027**, with Holly Wiberg and Shixiang Zhu."
   note: "Data always drifts, but not every shift matters. *RADAR* tells you when a shift actually degrades your current decision and warrants a change."
 - date: Dec 2026
